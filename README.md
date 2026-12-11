@@ -6,6 +6,8 @@ Free original Libretro games for Windows x64, designed for Wiimotes through Lich
 
 ## Neo Air Hockey Plus
 
+![Neo Air Hockey Plus title screen](Neo-Air-Hockey-Plus-image.png)
+
 Fast arcade air hockey for one or two players, with three CPU difficulties, persistent profiles, head-to-head records, nine mallet colors, 1080p rendering and 60 Hz simulation.
 
 **v0.42 — developer playtested.** No external ROM or BIOS required.
@@ -15,6 +17,8 @@ Fast arcade air hockey for one or two players, with three CPU difficulties, pers
 [Gameplay and installation guide](docs/neo-air-hockey-plus.md) · [Development repository](https://github.com/rcl0ng/neo-air-hockey-plus)
 
 ## Cryptid Nightfall Plus
+
+![Cryptid Nightfall Plus title artwork](cryptid.png)
 
 An original one- or two-player arcade-style lightgun adventure, remade for native 1080p Libretro gameplay.
 
