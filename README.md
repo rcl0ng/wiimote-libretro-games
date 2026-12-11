@@ -18,6 +18,8 @@ Current build: v0.42 (Windows x64), playtested and approved by the developer. Do
 
 An original arcade-style lightgun adventure for one or two players. In development; download and game-specific setup instructions coming later.
 
+[Development repository](https://github.com/rcl0ng/Cryptid-Nightfall)
+
 ## Getting started
 
 1. Install 64-bit RetroArch, Lichtknarre and vJoy.
