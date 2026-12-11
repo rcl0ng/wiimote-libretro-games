@@ -10,7 +10,7 @@ Play original standalone Libretro games on Windows with RetroArch, Lichtknarre a
 
 Fast two-player arcade air hockey, with solo CPU opponents, three difficulty levels, persistent player profiles, head-to-head records, nine mallet colors, 1080p rendering and 60 Hz simulation.
 
-Current prepared build: v0.42 (Windows x64). Download package pending publication.
+Current build: v0.42 (Windows x64), playtested and approved by the developer. Download package pending publication.
 
 [Gameplay and installation guide](docs/neo-air-hockey-plus.md) · [Development repository](https://github.com/rcl0ng/neo-air-hockey-plus)
 
