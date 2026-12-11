@@ -37,4 +37,4 @@ Back up neoairhockey-plus-profiles.dat in the configured save directory. The pac
 
 ## Build status
 
-The supplied v0.42 package includes native test results, screenshots, source and Windows structural checks. Its README notes that this Windows build and CPU balance still require human playtesting. See TEST-REPORT.md in the package.
+The supplied v0.42 package includes native test results, screenshots, source and Windows structural checks. The developer has since confirmed that v0.42 has been playtested and approved for release. See TEST-REPORT.md in the package.
