@@ -2,35 +2,40 @@
 
 **Monkey Slush Studios — original games for the Wiimote arcade.**
 
-Play original standalone Libretro games on Windows with RetroArch, Lichtknarre and vJoy. No external game ROM or BIOS is required for Neo Air Hockey Plus.
+Free original Libretro games for Windows x64, designed for Wiimotes through Lichtknarre and vJoy. Choose RetroBat or standalone RetroArch.
 
-## Games
+## Neo Air Hockey Plus
 
-### Neo Air Hockey Plus
+Fast arcade air hockey for one or two players, with three CPU difficulties, persistent profiles, head-to-head records, nine mallet colors, 1080p rendering and 60 Hz simulation.
 
-Fast two-player arcade air hockey, with solo CPU opponents, three difficulty levels, persistent player profiles, head-to-head records, nine mallet colors, 1080p rendering and 60 Hz simulation.
+**v0.42 — developer playtested.** No external ROM or BIOS required.
 
-Current build: v0.42 (Windows x64), playtested and approved by the developer. Download package pending publication.
+[RetroBat ZIP](https://github.com/rcl0ng/wiimote-libretro-games/releases/download/neo-air-hockey-plus-v0.42/Neo-Air-Hockey-Plus_v0.42_Windows-x64_RetroBat.zip) · [RetroArch ZIP](https://github.com/rcl0ng/wiimote-libretro-games/releases/download/neo-air-hockey-plus-v0.42/Neo-Air-Hockey-Plus_v0.42_Windows-x64_RetroArch.zip) · [Release notes](https://github.com/rcl0ng/wiimote-libretro-games/releases/tag/neo-air-hockey-plus-v0.42)
 
 [Gameplay and installation guide](docs/neo-air-hockey-plus.md) · [Development repository](https://github.com/rcl0ng/neo-air-hockey-plus)
 
-### Cryptid Nightfall Plus
+## Cryptid Nightfall Plus
 
-An original arcade-style lightgun adventure for one or two players. In development; download and game-specific setup instructions coming later.
+An original one- or two-player arcade-style lightgun adventure, remade for native 1080p Libretro gameplay.
 
-[Development repository](https://github.com/rcl0ng/Cryptid-Nightfall)
+**v0.3 — development preview.** Automated gameplay and package checks passed; physical Wiimote and Windows campaign testing remains pending.
+
+[RetroBat ZIP](https://github.com/rcl0ng/wiimote-libretro-games/releases/download/cryptid-nightfall-plus-v0.3/Cryptid-Nightfall-Plus_v0.3-test-candidate_Windows-x64_RetroBat.zip) · [RetroArch ZIP](https://github.com/rcl0ng/wiimote-libretro-games/releases/download/cryptid-nightfall-plus-v0.3/Cryptid-Nightfall-Plus_v0.3-test-candidate_Windows-x64_RetroArch.zip) · [Release notes](https://github.com/rcl0ng/wiimote-libretro-games/releases/tag/cryptid-nightfall-plus-v0.3)
+
+[Plus development branch](https://github.com/rcl0ng/Cryptid-Nightfall/tree/plus) · [Illustrated guide](https://github.com/rcl0ng/Cryptid-Nightfall/blob/plus/plus/docs/PLUS-GUIDE.pdf) · [Original SNES edition](https://github.com/rcl0ng/Cryptid-Nightfall)
 
 ## Getting started
 
-1. Install 64-bit RetroArch, Lichtknarre and vJoy.
+1. Install 64-bit RetroArch (or RetroBat), Lichtknarre and vJoy.
 2. Configure and calibrate your Wiimotes using the [input setup guide](docs/wiimote-setup.md).
-3. Check [Releases](https://github.com/rcl0ng/wiimote-libretro-games/releases) for available game packages.
-4. Follow the game-specific instructions. RetroBat integration is optional.
+3. Download the ZIP matching your frontend and extract its contents into that frontend's root directory. Back up existing configuration files before merging.
+4. Follow the included game-specific instructions. Cryptid requires its supplied .game file and accompanying assets; keep them together.
 
 ## More information
 
+- [All releases](https://github.com/rcl0ng/wiimote-libretro-games/releases)
 - [Troubleshooting](docs/troubleshooting.md)
 - [Credits and licensing](docs/credits-and-licensing.md)
 - [Companion Wiimote Libretro cores](https://github.com/rcl0ng/wiimote-libretro-cores)
 
-Actual title and gameplay screenshots will be added before the game release. This repository is a distribution and documentation hub; game versions are maintained independently.
+This repository is a distribution and documentation hub; game versions are maintained independently.
